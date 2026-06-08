@@ -1,18 +1,24 @@
 ---
 name: xiaoqi
-description: "Use when a task may be ambiguous or has user-visible side effects: SPEC discussion, requirements, goals, delegation, agent handoff, side chats, worktrees, automations, external messages, git commits, deletes, cloud sync, deployment, model/config changes, or when the user asks for a general solution rather than one example. Also use when fast-typed text may contain typos that affect intent."
+description: "Xiaoqi 消歧. Use when a task may be ambiguous or has user-visible side effects: SPEC discussion, requirements, goals, delegation, agent handoff, side chats, worktrees, automations, external messages, git commits, deletes, cloud sync, deployment, model/config changes, or when the user asks for a general solution rather than one example. Also use when fast-typed text may contain typos that affect intent."
+metadata:
+  aliases:
+    - xiaoqi
+    - 消歧
+    - anti ambiguity
+    - clarify intent
 ---
 
 # Xiaoqi
 
 Xiaoqi prevents collaborator drift before work starts. It applies to human-agent and agent-agent communication.
 
-Daily name: `Xiaoqi 消歧`. Explicit skill name: `$xiaoqi`.
+Daily name: `xiaoqi` / `消歧`. Explicit skill name: `$xiaoqi`.
 
 ## How To Invoke
 
 - Explicit skill invocation: `$xiaoqi`
-- Slash palette search: type `/xiao` or `/xiaoqi` and select `Xiaoqi 消歧`
+- Slash palette search: type `/xiao` or `/xiaoqi`; `/消歧` should work if the host honors skill aliases or description search.
 - Natural language: `消歧`, `help me disambiguate`, `confirm your interpretation first`
 - Shortcut trigger: `/check`
 - Agent handoff trigger: `/handoff`
