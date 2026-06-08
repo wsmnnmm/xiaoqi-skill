@@ -7,11 +7,12 @@ description: "Use when a task may be ambiguous or has user-visible side effects:
 
 Xiaoqi prevents collaborator drift before work starts. It applies to human-agent and agent-agent communication.
 
-Daily name: `消歧`. Explicit skill name: `$xiaoqi`.
+Daily name: `Xiaoqi 消歧`. Explicit skill name: `$xiaoqi`.
 
 ## How To Invoke
 
 - Explicit skill invocation: `$xiaoqi`
+- Slash palette search: type `/xiao` or `/xiaoqi` and select `Xiaoqi 消歧`
 - Natural language: `消歧`, `help me disambiguate`, `confirm your interpretation first`
 - Shortcut trigger: `/check`
 - Agent handoff trigger: `/handoff`
@@ -89,4 +90,3 @@ If the user writes `/handoff`, generate an agent handoff block using the contrac
 ## Relationship To Workflow Skills
 
 Xiaoqi aligns meaning. Workflow skills align execution process. Use Xiaoqi before workflow skills when task meaning, scope, or side effects are unclear.
-
