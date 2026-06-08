@@ -1,0 +1,8 @@
+interface:
+  display_name: "消歧"
+  short_description: "Align goals, scope, side effects, and done criteria"
+  default_prompt: "Use $xiaoqi to clarify intent, side effects, and done criteria before we proceed."
+
+policy:
+  allow_implicit_invocation: true
+
